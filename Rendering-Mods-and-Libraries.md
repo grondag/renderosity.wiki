@@ -48,8 +48,15 @@ FREX defines extensions to the Fabric API for shaders, conditional materials, mu
 ## Indigo
 ## Canvas
 ## JMX
-## Satin
 
-[Satin Project Site](https://github.com/Ladysnake/Satin)
+## Satin
+Satin makes it easier to create and manage data-driven full-frame effect shaders and provides various utilities and events for working with those shaders.
+
+**Links**
+* [Satin Project Site](https://github.com/Ladysnake/Satin)
+
 ## Simple Model Loader
+COMING SOON...
+
 ## Brocade
+COMING SOON...
