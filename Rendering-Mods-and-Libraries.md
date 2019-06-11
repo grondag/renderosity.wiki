@@ -38,7 +38,7 @@ Render-related APIs in Fabric are split into separate modules:
 ## FREX
 FREX defines extensions to the Fabric API for shaders, conditional materials, multi-layer materials, and other features in active development.  It also includes a shaded copy of the [JOML math library](https://github.com/JOML-CI/JOML) which offers specialized support for common rendering use cases in vector and matrix math.
 
-Most FREX features only become available when a FREX-compliant renderer (i.e. Canvas) is also loaded. However, it will operate with Indigo (with most new features disabled) so that mods can depend on it reliably.  Mods will however need to check if those features are active before using them unless the mod also depends on Canvas.
+Most FREX features only become available when a FREX-compliant renderer (i.e. [Canvas](#canvas)) is also loaded. However, it will operate with Indigo (with most new features disabled) so that mods can depend on it reliably.  Mods will however need to check if those features are active before using them unless the mod also depends on Canvas.
 
 Some FREX features do not require Canvas. Material loading, for example, can be used with Indigo but the resulting materials will not have unsupported features like shaders or multiple sprite depth.
     
