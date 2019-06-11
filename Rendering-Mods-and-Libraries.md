@@ -86,7 +86,7 @@ Canvas is a shader-based implementation of FREX, which means it also fully suppo
 * [Canvas Curse Site](https://minecraft.curseforge.com/projects/canvas-renderer)
 
 ## JMX
-Java Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft JSON model loading. It can also be configured to load *all* JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
+JSON Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft JSON model loading. It can also be configured to load *all* JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
 
 **Current Features**
 * Backwards compatibility with Vanilla model JSONs
