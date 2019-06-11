@@ -95,7 +95,7 @@ Java Model Extensions adds support for Fabric Rendering API and FREX features to
 * Material specification to control lighting, render layer
 * Material inheritance, similar to other JSON model inheritance
 * Support for separate definition for FREX renderers (useful for shaders)
-* FREX definitions can reference materials loaded via FREX JSON material loader
+* FREX definitions can reference shaders loaded via FREX JSON material loader
  
 **Links**
 * [JMX Project Site](https://github.com/grondag/json-model-extensions)
