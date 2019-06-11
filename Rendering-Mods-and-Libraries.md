@@ -50,7 +50,7 @@ FREX is not a Fabric project, but FREX features that become popular may be propo
 * [FREX Curse Site](https://minecraft.curseforge.com/projects/frex)
 
 ## Indigo
-Indigo is the default implementation of the Fabric Renderer API defined in the ```fabric-renderer-api-v1``` package.  It supports all features defined by the API, including:
+Indigo is the default implementation of the Fabric Renderer API and is included in the standard Fabric API distribution.  It supports all features defined by the API, including:
 * Per-quad control of emissive lighting and diffuse plus ambient occlusion shading.
 * Per-quad control of render layer.
 * Per-quad integer tag values for dynamic transformation and analysis.
