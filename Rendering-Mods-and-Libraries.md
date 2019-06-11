@@ -36,7 +36,11 @@ Render-related APIs in Fabric are split into separate modules:
 * [Fabric Discord](https://discord.gg/v6v4pMv)
 
 ## FREX
-FREX defines extensions to the Fabric API for shaders, conditional materials, multi-layer materials, and other features in active development.  FREX is not a Fabric project, but FREX features that become popular may be proposed for inclusion in the Fabric API.
+FREX defines extensions to the Fabric API for shaders, conditional materials, multi-layer materials, and other features in active development.  It also includes a shaded copy of the [JOML math library](https://github.com/JOML-CI/JOML) which offers specialized support for common rendering use cases in vector and matrix math.
+
+FREX interfaces extend the Fabric Renderer API interfaces where applicable, so that any renderer that implements FREX will be fully backwards compatible with the Fabric Renderer API and any mods that depend on it. If your mod does not require FREX features (or JOML) then you should reference the Fabric API instead of FREX. Your mod will still benefit from performance and visual improvements offered by FREX-compliant renderers.
+
+FREX is not a Fabric project, but FREX features that become popular may be proposed for inclusion in the Fabric API.
 
 ###### Random Fact: The "F" in FREX does not stand for Fabric.  What it does stand for varies based on how well the code is behaving. 
 
@@ -58,6 +62,10 @@ Indigo was designed for maximum compatibility with Vanilla Minecraft and other m
 Indigo will be automatically disabled when another renderer is loaded that implements the Fabric Renderer API.
 
 ## Canvas
+Canvas is a shader-based implementation of FREX, which means it also fully supports the Fabric Renderer API.  It is currently the only FREX-compliant renderer.
+
+**Links**
+
 ## JMX
 
 ## Satin
