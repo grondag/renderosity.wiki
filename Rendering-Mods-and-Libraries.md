@@ -68,7 +68,22 @@ Indigo will be automatically disabled when another renderer is loaded that imple
 ## Canvas
 Canvas is a shader-based implementation of FREX, which means it also fully supports the Fabric Renderer API.  It is currently the only FREX-compliant renderer.
 
+**Current Features** 
+* All Fabric Renderer API features (same features as Indigo)
+* Faster chunk loading
+* Smooth lighting
+* Hardcore darkness (terrain only)
+* Less foggy fog
+* Multi-sprite materials for borders and blended/composite texturing effects
+* Material Shaders - mod authors can define custom shaders for model materials
+* Conditional Materials - materials that are only rendered when a global condition is true
+* Apply shaders and emissive effects during item rendering
+* JSON file material definition (via FREX)
+
 **Links**
+* [Canvas Project Page](https://github.com/grondag/canvas)
+* [Canvas Feature Roadmap](https://github.com/grondag/canvas/wiki/Canvas-Feature-Roadmap)
+* [Canvas Curse Site](https://minecraft.curseforge.com/projects/canvas-renderer)
 
 ## JMX
 
