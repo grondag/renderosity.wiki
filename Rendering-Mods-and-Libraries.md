@@ -46,6 +46,15 @@ FREX defines extensions to the Fabric API for shaders, conditional materials, mu
 * [FREX Curse Site](https://minecraft.curseforge.com/projects/frex)
 
 ## Indigo
+Indigo is the default implementation of the Fabric Renderer API defined in the ```fabric-renderer-api-v1``` package.  It supports all features defined by the API, including:
+* Per-quad control of emissive lighting and diffuse plus ambient occlusion shading.
+* Dynamic block models and item models
+* Improved lighting for angled and irregular shapes
+
+Indigo was designed for maximum compatibility with Vanilla Minecraft and other mods, but may offer some minor performance improvements for chunk-loading. 
+
+Indigo will be automatically disabled when another renderer is loaded that implements the Fabric Renderer API.
+
 ## Canvas
 ## JMX
 
