@@ -2,7 +2,7 @@ Information Portal for Fabric Rendering
 
 # Introduction
 
-* **[Terms of Art](Terms-of-Art)**: All the things, collected and explained.
+* **[Rendering Mods and Libraries](Rendering-Mods-and-Libraries)**: All the rendery things, collected and explained.
 
 # How Tos
 
