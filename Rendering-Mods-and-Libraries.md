@@ -57,7 +57,7 @@ Indigo is the default implementation of the Fabric Renderer API defined in the `
 * Fully dynamic block and item model output. 
 * Improved lighting for angled and irregular shapes
 
-Indigo was designed for maximum compatibility with Vanilla Minecraft and other mods, but may offer some minor performance improvements for chunk-loading. 
+Indigo was designed for high fidelity to Vanilla Minecraft rendering and maximum compatibility in heavily modded environments, but may offer some minor performance improvements for chunk-loading. 
 
 Indigo will be automatically disabled when another renderer is loaded that implements the Fabric Renderer API.
 
