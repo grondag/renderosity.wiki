@@ -1,1 +1,1 @@
-Welcome to the renderosity wiki!
+Information Portal for Fabric Rendering
