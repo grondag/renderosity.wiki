@@ -102,8 +102,9 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * FREX definitions can reference shaders loaded via FREX JSON material loader
  
 **Links**
-* [JMX Project Site](https://github.com/grondag/json-model-extensions)
+* [JMX Wiki](https://github.com/grondag/json-model-extensions/wiki)
 * [JMX Curse Site](https://minecraft.curseforge.com/projects/jmx)
+* [JMX Source](https://github.com/grondag/json-model-extensions)
 
 ## Satin
 Satin makes it easier to create and manage data-driven full-frame effect shaders and provides various utilities and events for working with those shaders.
