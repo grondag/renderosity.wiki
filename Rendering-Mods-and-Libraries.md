@@ -61,6 +61,10 @@ Indigo was designed for high fidelity to Vanilla Minecraft rendering and maximum
 
 Indigo will be automatically disabled when another renderer is loaded that implements the Fabric Renderer API.
 
+**Links**
+* [Indigo Package in Fabric API](https://github.com/FabricMC/fabric/tree/master/fabric-renderer-indigo)
+* [Pull Request #65](https://github.com/FabricMC/fabric/pull/65)
+
 ## Canvas
 Canvas is a shader-based implementation of FREX, which means it also fully supports the Fabric Renderer API.  It is currently the only FREX-compliant renderer.
 
