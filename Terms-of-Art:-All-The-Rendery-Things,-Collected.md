@@ -22,12 +22,12 @@ The Fabric tool chain is host to rapidly-advancing rendering capabilities.  Howe
 Most of the capabilities documented on this site are part of or enabled by the Fabric API.  If you don't know what Fabric is yet, you should [learn about it](https://fabricmc.net/) before you continue. 
 
 Render-related APIs in Fabric are split into separate modules:
-* fabric-models-v0
-* fabric-renderer-api-v1
-* fabric-rendering-data-attachment-v1
-* fabric-rendering-fluids-v1
-* fabric-rendering-v0
-* fabric-textures-v0
+* **fabric-models-v0**: Hooks for loading custom models and model-related resources.
+* **fabric-renderer-api-v1**: Interfaces for fancy/dynamic terrain and item rendering.
+* **fabric-rendering-data-attachment-v1**: Thread-safe access to BlockEntity data during terrain rendering.
+* **fabric-rendering-fluids-v1**: Hooks for custom fluid textures.
+* **fabric-rendering-v0**: General hooks (entity renderers, block colors, reload event) 
+* **fabric-textures-v0**: Hooks for loading custom textures 
 
 **Links**
 * [Fabric Home Page](https://fabricmc.net/)
