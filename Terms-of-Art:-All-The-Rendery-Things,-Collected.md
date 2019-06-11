@@ -36,8 +36,14 @@ Render-related APIs in Fabric are split into separate modules:
 * [Fabric Discord](https://discord.gg/v6v4pMv)
 
 ## FREX
+FREX defines extensions to the Fabric API for shaders, conditional materials, multi-layer materials, and other features in active development.  FREX is not a Fabric project, but FREX features that become popular may be proposed for inclusion in the Fabric API.
 
-[FREX API Javadocs](https://grondag.github.io/renderosity/frex-api-javadoc/index.html)
+###### Random Fact: The "F" in FREX does not stand for Fabric.  What it does stand for varies based on how well the code is behaving. 
+
+**Links**
+* [FREX Project Page](https://github.com/grondag/frex)
+* [FREX API Javadocs](https://grondag.github.io/renderosity/frex-api-javadoc/index.html)
+* [FREX Curse Site](https://minecraft.curseforge.com/projects/frex)
 
 ## Indigo
 ## Canvas
