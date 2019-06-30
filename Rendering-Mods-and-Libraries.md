@@ -14,7 +14,7 @@ The Fabric tool chain is host to rapidly-advancing rendering capabilities.  Howe
 
 * [Simple Model Loader](#simple-model-loader): (Future) Base model classes and loader supporting all API features.  
 
-* [Brocade](#brocade): (Future) Advanced library for dynamic models with extensive features.  
+* [Exotic Matter](#exotic-matter): (Future) Advanced library for dynamic models with extensive features.  
 
 
 ## Fabric Rendering API
@@ -115,5 +115,5 @@ Satin makes it easier to create and manage data-driven full-frame effect shaders
 ## Simple Model Loader
 COMING SOON...
 
-## Brocade
+## Exotic Matter (formerly Brocade)
 COMING SOON...
