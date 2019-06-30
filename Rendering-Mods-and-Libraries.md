@@ -115,5 +115,6 @@ Satin makes it easier to create and manage data-driven full-frame effect shaders
 ## Simple Model Loader
 COMING SOON...
 
-## Exotic Matter (formerly Brocade)
-COMING SOON...
+## Exotic Matter
+(formerly called Brocade)
+[COMING SOON...](https://github.com/grondag/exotic-matter-2)
