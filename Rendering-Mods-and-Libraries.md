@@ -10,6 +10,8 @@ The Fabric tool chain is host to rapidly-advancing rendering capabilities.  Howe
 
 * [JMX](#jmx): Extensions to Minecraft JSON Model Loader enabling features of the Rendering API and FREX.  
 
+* [FOML](#foml):  OBJ Model Loader
+
 * [Satin](#satin): Full-frame, post-render shader loader.
 
 * [Simple Model Loader](#simple-model-loader): (Future) Base model classes and loader supporting all API features.  
@@ -105,6 +107,12 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * [JMX Wiki](https://github.com/grondag/json-model-extensions/wiki)
 * [JMX Curse Site](https://minecraft.curseforge.com/projects/jmx)
 * [JMX Source](https://github.com/grondag/json-model-extensions)
+
+## FOML
+OBJ Model Loader for Fabric
+
+**Links**
+* [FOML Source](https://github.com/NerdHubMC/FOML)
 
 ## Satin
 Satin makes it easier to create and manage data-driven full-frame effect shaders and provides various utilities and events for working with those shaders.
