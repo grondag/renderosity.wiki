@@ -14,9 +14,7 @@ The Fabric tool chain is host to rapidly-advancing rendering capabilities.  Howe
 
 * [Satin](#satin): Full-frame, post-render shader loader.
 
-* [Simple Model Loader](#simple-model-loader): (Future) Base model classes and loader supporting all API features.  
-
-* [Exotic Matter](#exotic-matter): (Future) Advanced library for dynamic models with extensive features.  
+* [Exotic Matter](#exotic-matter): Advanced library for dynamic models with extensive features.  
 
 
 ## Fabric Rendering API
@@ -120,9 +118,19 @@ Satin makes it easier to create and manage data-driven full-frame effect shaders
 **Links**
 * [Satin Project Site](https://github.com/Ladysnake/Satin)
 
-## Simple Model Loader
-COMING SOON...
-
 ## Exotic Matter
-(formerly called Brocade)
-[COMING SOON...](https://github.com/grondag/exotic-matter-2)
+Exotic Matter (XM) is modeling library for Minecraft modding with powerful features. Current capabilities include:
+
+* Dynamic mesh specification, generation and baking
+* Low-allocation design with high-performance caching, suitable for run-time operation
+* Texture library and registry
+* Automatic mesh painting based on texture and surface metadata
+* Connected textures and shapes
+* Multi-layer texture effects (currently up to three textures per surface)
+* Multi-block textures
+* Built-in mesh primitives
+* Constructive Solid Geometry operarations on meshes
+* Support for custom textures, primitives
+
+[XM Source](https://github.com/grondag/exotic-matter-2)
+[XM Curse Site](https://www.curseforge.com/minecraft/mc-mods/exotic-matter-library)
